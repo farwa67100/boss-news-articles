@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+Sitemap: https://news.bossvoiceai.bbroot.com/sitemap.xml
+Host: news.bossvoiceai.bbroot.com
